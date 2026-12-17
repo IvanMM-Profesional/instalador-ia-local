@@ -1,6 +1,6 @@
 # Instalador de IA local
 
-> *Windows installer that reads the computer's hardware, recommends the local AI model it can run, and installs it with integrity checks and explicit user consent.*
+> *Instalador para Windows que lee las características del equipo, recomienda el modelo de IA local que puede ejecutar y lo instala con comprobación de integridad y consentimiento expreso del usuario.*
 
 ![Demostración: aceptar, descargar, verificar e instalar](docs/demo.gif)
 
