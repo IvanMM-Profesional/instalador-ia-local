@@ -16,7 +16,7 @@ Este instalador mira el equipo, elige el modelo que le cabe, lo instala verifica
 
 ## Vídeo
 
-[▶ Ver la demostración completa (54 s, MP4)](docs/video/instalador-ia-local.mp4)
+[▶ Ver la demostración completa (54 s)](https://ivanmm-profesional.github.io/instalador-ia-local/docs/video/instalador-ia-local.mp4) · [MP4 en el repositorio](docs/video/instalador-ia-local.mp4)
 
 ## Capturas
 
